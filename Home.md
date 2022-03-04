@@ -1,4 +1,4 @@
-BNU-CO453-ConsoleApps15 wiki!
+
 
 # C# Console Applications App01 to App05
 | Author | Details |
