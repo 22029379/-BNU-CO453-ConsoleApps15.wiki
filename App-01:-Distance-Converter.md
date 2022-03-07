@@ -42,6 +42,7 @@ Only one of the the following features is required to achieve an outstanding app
 ![Activity Diagram new](https://github.com/22029379/-BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/App01/New%20UML%20diagram2.vpd.png)
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
+![Class App01](https://github.com/22029379/-BNU-CO453-ConsoleApps15/blob/master/ConsoleAppProject/App01/Class%20App01.PNG)
 
 ## Required Screen Shots
 ### Screen Shot 1 
